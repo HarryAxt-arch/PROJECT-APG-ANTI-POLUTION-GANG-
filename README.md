@@ -8,4 +8,6 @@ Ini adalah Projek Bot Discord untuk mengklasifikasikan Jenis jenis Polusi, membe
 * Tes Ringan untuk menguji/mengukur tingkat kepemahaman anda tentang tingkat polusi!
 
 ## Teknologi
-* WIP
+* Discord.py
+* Google Teachable Machine
+* (Type shi)
